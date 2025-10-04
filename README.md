@@ -4,10 +4,6 @@
 
 ## Visual Showcase
 
-![Project Banner/GIF Demo/Screenshot Placeholder](assets/images/banner.png)
-
-*(Replace this placeholder with an engaging project banner, a GIF demonstrating key functionality, or a compelling screenshot of the application in action.)*
-
 ## Project Overview
 
 This project, named **ZOWE**, introduces a **Shared Orbital Bus (SOB)** concept to mitigate the growing challenges in Low Earth Orbit (LEO). LEO is increasingly congested with diverse missions, leading to rising traffic, debris, and operational complexities. With over 40,000 tracked objects and 11,000 active payloads, the risk of collisions and the cost of operations are escalating [1], [2].
